@@ -1,0 +1,43 @@
+{
+  "method_id": "SX-0332",
+  "alias": "",
+  "slug": "sciex332",
+  "tier": "reference",
+  "doc_title": "《332. 大体积进样直接检测水中247种PPCPs及农药残留的LC-MS/MS快速筛查和定量方法》",
+  "brand": "SCIEX",
+  "env_level": "E3",
+  "env": {
+    "column_raw": "Phenomenex Kinetex F5（50×3.0 mm，2.6 µm）",
+    "column_name": "Phenomenex Kinetex F5",
+    "hsm_name": "Phenomenex Kinetex F5",
+    "hsm_match_mode": "exact",
+    "tanaka_name": "Phenomenex Kinetex F5",
+    "tanaka_match_mode": "exact",
+    "particle_um": 2.6,
+    "temp_C": 40.0,
+    "flow_mL_min": 0.4,
+    "gradient_present": true,
+    "ph_value": 2.6,
+    "ph_source": "inferred",
+    "ph_basis": "inferred: 甲酸 0.1%",
+    "full_model": true,
+    "documented": true
+  },
+  "data_qc": {
+    "source_rt_rows": 251,
+    "unique_structures": 212,
+    "used": 211,
+    "excluded": 1,
+    "exclusion_file": "exclusions.csv"
+  },
+  "n_compounds": 211,
+  "rt_min": 0.58,
+  "rt_max": 11.84,
+  "data_sources": {
+    "registry": "registry/methods_registry.csv",
+    "measurements": "registry/measurements.csv"
+  },
+  "package_version": "v1",
+  "created": "2026-11-24T05:56:57.408020+00:00",
+  "model_backend": "GNN keep340 + 14161-param head（冻结表示）; 2-step 官方权重"
+}

@@ -1,0 +1,6 @@
+﻿package,tier,method_id,alias,brand,n_compounds,rt_min,rt_max,env_level,column,ph,n_train,n_test,transfer_mae_min,two_step_variant,two_step_mae_min,two_step_variants,quality,quality_fail,quality_warn
+AG-0043__agilent43,example,AG-0043,,Agilent,221,1.56,17.86,E0,,,176,45,2.208,agnostic,2.583,agnostic,pass,0,1
+AG-0078__agilent78,reference,AG-0078,M3,Agilent,355,0.62,13.08,E3,Agilent ZORBAX Eclipse Plus C18,4.7,285,70,0.794,agnostic,0.848,"full,nocol,agnostic",pass,0,0
+AG-0325__agilent325,core,AG-0325,M2,Agilent,232,1.71,19.02,E3,Agilent InfinityLab Poroshell 120 EC-C18,3.0,187,45,1.708,agnostic,1.166,"full,nocol,agnostic",pass,0,0
+AG-0505__agilent505,core,AG-0505,M1,Agilent,433,1.41,9.62,E3,Agilent ZORBAX Eclipse Plus C18,3.0,348,85,0.838,nocol,0.62,"full,nocol,agnostic",pass,0,0
+SX-0332__sciex332,reference,SX-0332,,SCIEX,211,0.58,11.84,E3,Phenomenex Kinetex F5,2.6,170,41,0.63,agnostic,0.693,"full,nocol,agnostic",pass,0,0

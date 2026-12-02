@@ -1,0 +1,21 @@
+{
+ "args": {
+  "pkl": "data/cache/smrt_r1_full.pkl",
+  "limit": 20000,
+  "epochs": 60,
+  "batch": 64,
+  "lr": 0.0001,
+  "decay": 0.85,
+  "decay_every": 10,
+  "dev_frac": 0.1,
+  "patience": 30,
+  "seed": 1234,
+  "tag": "small",
+  "threads": 0
+ },
+ "N": 477,
+ "n_train": 18000,
+ "n_dev": 2000,
+ "n_params": 51169,
+ "radius": 1
+}

@@ -1,0 +1,8 @@
+# 实测环境：Python 3.12 / torch 2.5.1+cpu / rdkit 2024.09.6 / numpy 1.26.4 / matplotlib 3.11.2
+# 只装 CPU 版 PyTorch 时，可先执行：
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.0
+numpy>=1.24,<2
+pandas>=2.0
+rdkit>=2023.9
+matplotlib>=3.7

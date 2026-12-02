@@ -1,0 +1,3 @@
+﻿smiles,name,name_en,cas,rt_min,exclude_reason
+CCN1CCN(C(=O)NC(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)[O-])c2ccccc2)C(=O)C1=O.[Na+],Pipracil,Pipracil,59703-84-3,3.94,gnn_embedding_missing
+Cc1c(N(C)CS(=O)(=O)[O-])c(=O)n(-c2ccccc2)n1C.[Na+],Dipyrone,Dipyrone,68-89-3,7.78,gnn_embedding_missing

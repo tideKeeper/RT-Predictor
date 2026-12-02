@@ -1,0 +1,4 @@
+﻿smiles,name,name_en,cas,rt_min,exclude_reason
+COc1cc(OC)nc(Oc2cccc(Oc3nc(OC)cc(OC)n3)c2C(=O)[O-])n1.[Na+],Bispyribac,Bispyribac,125401-92-5,5.17,gnn_embedding_missing
+COc1nn(C(=O)[N-]S(=O)(=O)c2ccccc2OC(F)(F)F)c(=O)n1C.[Na+],Flucarbazone-sodium,Flucarbazone-sodium,181274-17-9,2.04,gnn_embedding_missing
+COc1cc(OC)nc(NC(=O)[N-]S(=O)(=O)c2ncccc2OCC(F)(F)F)n1.[Na+],Trifloxysulfuron (sodium),Trifloxysulfuron (sodium),199119-58-9,3.91,gnn_embedding_missing

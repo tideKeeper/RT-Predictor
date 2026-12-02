@@ -1,0 +1,43 @@
+{
+  "schema": "rtp-models-v1",
+  "version": "1.0.0",
+  "models": [
+    {
+      "id": "gnn_base_keep340",
+      "role": "gnn_base",
+      "path": "models/base/keep340_best.pt",
+      "sha256": "51F96CAC1F06D400CD8D17647E7D06B4D821C3E6DCA6BDAD6AF4381454C7F77D",
+      "params": 51649,
+      "N": 487,
+      "radius": 1,
+      "source": "GNN-RT 迁移底座（keep340）"
+    },
+    {
+      "id": "twostep_full",
+      "role": "twostep_variant",
+      "variant": "full",
+      "path": "models/twostep/2-step0525.pt",
+      "sha256": "0DEF661537FAC5E6FEBFB96142343EBEE8A1A15C8A48C16B1F169E9652E87FB8",
+      "params": 951425,
+      "needs": ["column_hsm_tanaka", "ph"]
+    },
+    {
+      "id": "twostep_nocol",
+      "role": "twostep_variant",
+      "variant": "nocol",
+      "path": "models/twostep/2-step0525_nocolumn.pt",
+      "sha256": "129A18991CD26610E5F39835832147F12C84805F1A9840ECA3D89B2C77A28CB8",
+      "params": 948353,
+      "needs": ["ph"]
+    },
+    {
+      "id": "twostep_agnostic",
+      "role": "twostep_variant",
+      "variant": "agnostic",
+      "path": "models/twostep/2-step0525_setupagnostic.pt",
+      "sha256": "83B171A89AFEDCEBE21C3B29F01A903DE00B91E432AB2AAA8597564770AF2F37",
+      "params": 948097,
+      "needs": []
+    }
+  ]
+}

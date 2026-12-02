@@ -1,0 +1,110 @@
+{
+  "package": "AG-0043__agilent43",
+  "tier": "example",
+  "n_compounds": 221,
+  "env_level": "E0",
+  "selected_variant": "agnostic",
+  "transfer_mae_min": 2.20786610560947,
+  "two_step_mae_min": 2.5831044776119407,
+  "checks": [
+    {
+      "check": "required_files",
+      "ok": true,
+      "status": "pass",
+      "detail": "齐全"
+    },
+    {
+      "check": "size>=30",
+      "ok": true,
+      "status": "pass",
+      "detail": "221 条"
+    },
+    {
+      "check": "compound_id_unique",
+      "ok": true,
+      "status": "pass",
+      "detail": "221/221"
+    },
+    {
+      "check": "canonical_unique",
+      "ok": true,
+      "status": "pass",
+      "detail": "221/221"
+    },
+    {
+      "check": "rt_finite",
+      "ok": true,
+      "status": "pass",
+      "detail": "RT 1.56–17.86"
+    },
+    {
+      "check": "smiles_parse",
+      "ok": true,
+      "status": "pass",
+      "detail": "100.0%"
+    },
+    {
+      "check": "env_13d_complete",
+      "ok": true,
+      "status": "pass",
+      "detail": "env_level=E0，不需要（降级路径）"
+    },
+    {
+      "check": "ph_basis",
+      "ok": false,
+      "status": "warn",
+      "detail": "ph_source=none；None"
+    },
+    {
+      "check": "transfer_split_partition",
+      "ok": true,
+      "status": "pass",
+      "detail": "train 176 / test 45 / all 221"
+    },
+    {
+      "check": "two_step_splits",
+      "ok": true,
+      "status": "pass",
+      "detail": "5 组 × 20 锚点，覆盖全部化合物"
+    },
+    {
+      "check": "roi_finite",
+      "ok": true,
+      "status": "pass",
+      "detail": "agnostic: 221/221"
+    },
+    {
+      "check": "two_step_reproducible",
+      "ok": true,
+      "status": "pass",
+      "detail": "agnostic 5 组均一致"
+    },
+    {
+      "check": "transfer_reproducible",
+      "ok": true,
+      "status": "pass",
+      "detail": "重训 2.2079 vs 记录 2.2079 min"
+    },
+    {
+      "check": "head_keys",
+      "ok": true,
+      "status": "pass",
+      "detail": "14 个张量"
+    },
+    {
+      "check": "base_sha256",
+      "ok": true,
+      "status": "pass",
+      "detail": "51f96cac1f06d400…"
+    },
+    {
+      "check": "qc_notes_recorded",
+      "ok": true,
+      "status": "pass",
+      "detail": "QC 备注 0 条；剔除 0 条（源 223 行）"
+    }
+  ],
+  "n_fail": 0,
+  "n_warn": 1,
+  "verdict": "pass"
+}

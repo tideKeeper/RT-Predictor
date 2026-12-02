@@ -1,0 +1,43 @@
+{
+  "method_id": "AG-0043",
+  "alias": "",
+  "slug": "agilent43",
+  "tier": "example",
+  "doc_title": "《43. Development of a Method for Multipesticide Analysis Using the Agilent 1260 Infinity Analytical SFC System with Triple Quadrupole MS Detection》",
+  "brand": "Agilent",
+  "env_level": "E0",
+  "env": {
+    "column_raw": "Agilent ZORBAX NH2（4.6×150 mm，5 µm，P/N 883952-708）",
+    "column_name": "Agilent ZORBAX NH2",
+    "hsm_name": null,
+    "hsm_match_mode": "none",
+    "tanaka_name": null,
+    "tanaka_match_mode": "none",
+    "particle_um": 5.0,
+    "temp_C": 40.0,
+    "flow_mL_min": 3.0,
+    "gradient_present": true,
+    "ph_value": null,
+    "ph_source": "none",
+    "ph_basis": null,
+    "full_model": false,
+    "documented": false
+  },
+  "data_qc": {
+    "source_rt_rows": 223,
+    "unique_structures": 221,
+    "used": 221,
+    "excluded": 0,
+    "exclusion_file": "exclusions.csv"
+  },
+  "n_compounds": 221,
+  "rt_min": 1.56,
+  "rt_max": 17.86,
+  "data_sources": {
+    "registry": "registry/methods_registry.csv",
+    "measurements": "registry/measurements.csv"
+  },
+  "package_version": "v1",
+  "created": "2026-11-24T05:56:58.972778+00:00",
+  "model_backend": "GNN keep340 + 14161-param head（冻结表示）; 2-step 官方权重"
+}

@@ -1,0 +1,43 @@
+{
+  "method_id": "AG-0078",
+  "alias": "M3",
+  "slug": "agilent78",
+  "tier": "reference",
+  "doc_title": "《78. 使用超高灵敏度三重四极杆质谱仪实现水中药物和个人护理用品 (PPCP) 的高通量检测》",
+  "brand": "Agilent",
+  "env_level": "E3",
+  "env": {
+    "column_raw": "Agilent ZORBAX Eclipse Plus C18（2.1×100 mm，1.8 µm），P/N 959758-902",
+    "column_name": "Agilent ZORBAX Eclipse Plus C18",
+    "hsm_name": "Agilent ZORBAX Eclipse Plus C18",
+    "hsm_match_mode": "exact",
+    "tanaka_name": "Agilent ZORBAX Eclipse Plus C18",
+    "tanaka_match_mode": "exact",
+    "particle_um": 1.8,
+    "temp_C": 40.0,
+    "flow_mL_min": 0.3,
+    "gradient_present": true,
+    "ph_value": 4.7,
+    "ph_source": "inferred",
+    "ph_basis": "inferred: 乙酸铵+乙酸缓冲",
+    "full_model": true,
+    "documented": true
+  },
+  "data_qc": {
+    "source_rt_rows": 379,
+    "unique_structures": 357,
+    "used": 355,
+    "excluded": 2,
+    "exclusion_file": "exclusions.csv"
+  },
+  "n_compounds": 355,
+  "rt_min": 0.62,
+  "rt_max": 13.08,
+  "data_sources": {
+    "registry": "registry/methods_registry.csv",
+    "measurements": "registry/measurements.csv"
+  },
+  "package_version": "v1",
+  "created": "2026-11-24T05:56:52.570475+00:00",
+  "model_backend": "GNN keep340 + 14161-param head（冻结表示）; 2-step 官方权重"
+}

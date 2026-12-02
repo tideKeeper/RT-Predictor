@@ -1,0 +1,2 @@
+﻿smiles,name,name_en,cas,rt_min,exclude_reason
+Cn1nnnc1SCC1=C(C(=O)[O-])N2C(=O)[C@@H](NC(=O)[C@H](O)c3ccccc3)[C@H]2SC1.[Li+],头孢孟多锂,Cefamandole lithium,未提供,4.61,gnn_embedding_missing

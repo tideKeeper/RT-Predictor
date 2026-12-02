@@ -1,0 +1,2 @@
+﻿smiles,name,name_en,cas,rt_min,exclude_reason
+COc1cc(OC)nc(Oc2cccc(Oc3nc(OC)cc(OC)n3)c2C(=O)[O-])n1.[Na+],双草醚钠盐,bispyribac-sodium,125401-92-5,10.39,gnn_embedding_missing

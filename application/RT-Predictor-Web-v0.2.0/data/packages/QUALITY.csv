@@ -1,0 +1,6 @@
+﻿package,tier,n_compounds,env_level,selected_variant,transfer_mae_min,two_step_mae_min,checks,fail,warn,verdict
+AG-0043__agilent43,example,221,E0,agnostic,2.208,2.583,16,0,1,pass
+AG-0078__agilent78,reference,355,E3,agnostic,0.794,0.848,17,0,0,pass
+AG-0325__agilent325,core,232,E3,agnostic,1.708,1.166,19,0,0,pass
+AG-0505__agilent505,core,433,E3,nocol,0.838,0.62,19,0,0,pass
+SX-0332__sciex332,reference,211,E3,agnostic,0.63,0.693,17,0,0,pass

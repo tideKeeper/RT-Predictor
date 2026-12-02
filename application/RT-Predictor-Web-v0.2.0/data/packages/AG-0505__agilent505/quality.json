@@ -1,0 +1,128 @@
+{
+  "package": "AG-0505__agilent505",
+  "tier": "core",
+  "n_compounds": 433,
+  "env_level": "E3",
+  "selected_variant": "nocol",
+  "transfer_mae_min": 0.8381737912682926,
+  "two_step_mae_min": 0.6198074381113508,
+  "checks": [
+    {
+      "check": "required_files",
+      "ok": true,
+      "status": "pass",
+      "detail": "齐全"
+    },
+    {
+      "check": "size>=30",
+      "ok": true,
+      "status": "pass",
+      "detail": "433 条"
+    },
+    {
+      "check": "compound_id_unique",
+      "ok": true,
+      "status": "pass",
+      "detail": "433/433"
+    },
+    {
+      "check": "canonical_unique",
+      "ok": true,
+      "status": "pass",
+      "detail": "433/433"
+    },
+    {
+      "check": "rt_finite",
+      "ok": true,
+      "status": "pass",
+      "detail": "RT 1.41–9.62"
+    },
+    {
+      "check": "smiles_parse",
+      "ok": true,
+      "status": "pass",
+      "detail": "100.0%"
+    },
+    {
+      "check": "env_13d_complete",
+      "ok": true,
+      "status": "pass",
+      "detail": "柱 Agilent ZORBAX Eclipse Plus C18"
+    },
+    {
+      "check": "env_ph",
+      "ok": true,
+      "status": "pass",
+      "detail": "pH=3.0"
+    },
+    {
+      "check": "ph_basis",
+      "ok": true,
+      "status": "pass",
+      "detail": "ph_source=inferred；inferred: 甲酸铵+甲酸缓冲"
+    },
+    {
+      "check": "transfer_split_partition",
+      "ok": true,
+      "status": "pass",
+      "detail": "train 348 / test 85 / all 433"
+    },
+    {
+      "check": "two_step_splits",
+      "ok": true,
+      "status": "pass",
+      "detail": "5 组 × 20 锚点，覆盖全部化合物"
+    },
+    {
+      "check": "roi_finite",
+      "ok": true,
+      "status": "pass",
+      "detail": "nocol: 433/433"
+    },
+    {
+      "check": "two_step_reproducible",
+      "ok": true,
+      "status": "pass",
+      "detail": "nocol 5 组均一致"
+    },
+    {
+      "check": "transfer_reproducible",
+      "ok": true,
+      "status": "pass",
+      "detail": "重训 0.8382 vs 记录 0.8382 min"
+    },
+    {
+      "check": "head_keys",
+      "ok": true,
+      "status": "pass",
+      "detail": "14 个张量"
+    },
+    {
+      "check": "base_sha256",
+      "ok": true,
+      "status": "pass",
+      "detail": "51f96cac1f06d400…"
+    },
+    {
+      "check": "qc_notes_recorded",
+      "ok": true,
+      "status": "pass",
+      "detail": "QC 备注 0 条；剔除 3 条（源 466 行）"
+    },
+    {
+      "check": "tier_core_size",
+      "ok": true,
+      "status": "pass",
+      "detail": "核心包 433 条"
+    },
+    {
+      "check": "tier_core_env",
+      "ok": true,
+      "status": "pass",
+      "detail": "环境 E3"
+    }
+  ],
+  "n_fail": 0,
+  "n_warn": 0,
+  "verdict": "pass"
+}

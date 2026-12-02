@@ -1,0 +1,21 @@
+{
+  "files": [
+    "compounds.csv",
+    "exclusions.csv",
+    "features.csv",
+    "manifest.json",
+    "method.json",
+    "model_card.md",
+    "roi.csv",
+    "splits.json",
+    "transfer\\head.pt",
+    "transfer\\metrics.json",
+    "two_step\\metrics.json"
+  ],
+  "created": "2026-11-24T05:56:58.979616+00:00",
+  "python": "3.12.10",
+  "packages": {
+    "torch": "2.5.1+cpu",
+    "rdkit": "2024.9.6"
+  }
+}

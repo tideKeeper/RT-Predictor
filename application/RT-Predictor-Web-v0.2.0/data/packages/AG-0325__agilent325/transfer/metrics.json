@@ -1,0 +1,15 @@
+{
+  "fixed_holdout": {
+    "n": 45,
+    "mae_min": 1.7080152648925782,
+    "median_ae_min": 1.482811569213867,
+    "within_30s_pct": 15.555555555555555,
+    "within_60s_pct": 35.55555555555556,
+    "order_ge10s_pct": 86.83127572016461,
+    "order_near_pct": 66.66666666666666,
+    "spearman": 0.8791831357048747
+  },
+  "n_train": 187,
+  "n_test": 45,
+  "head_params": 14161
+}
