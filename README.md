@@ -11,7 +11,7 @@
 | 目录 | 内容 | 入口 |
 | --- | --- | --- |
 | [`for train/`](<for train/README.md>) | 训练底座：GNN-RT 上游原版、2-step 官方代码、PyTorch 复刻训练脚本 | `for train/README.md` |
-| [`application/`](application/README.md) | Web 应用 v0.3.0 的说明、示例与模型；免安装包在 Release | [Releases](https://github.com/tideKeeper/RT-Predictor/releases) |
+| [`application/`](application/README.md) | Web 应用 v0.3.0 的说明、示例与模型；免安装包在 Release | [v0.3.0 下载](https://github.com/tideKeeper/RT-Predictor/releases/tag/v0.3.0) |
 | [`for test/`](<for test/README.md>) | 三套公开数据，覆盖迁移训练、两步法、跨方法盲测 | `for test/README.md` |
 | [`docs/`](<docs/RT-predict指引.html>) | 原理与选路指引、实验室验证摘要 | `docs/RT-predict指引.html` |
 
@@ -62,7 +62,7 @@ RT-Predictor/
 
 ### 3.1 直接用应用
 
-Windows 免安装包不进 Git 仓库：运行时里的 `torch_cpu.dll` 约 238MB，超过 GitHub 单文件 100MB 限制。从 [Releases](https://github.com/tideKeeper/RT-Predictor/releases) 下载 `RT-Predictor-Web-v0.3.0.zip`，解压后：
+Windows 免安装包不进 Git 仓库：运行时里的 `torch_cpu.dll` 约 238MB，超过 GitHub 单文件 100MB 限制。从 [v0.3.0 Release](https://github.com/tideKeeper/RT-Predictor/releases/tag/v0.3.0) 下载 `RT-Predictor-Web-v0.3.0.zip`，解压后：
 
 1. 双击 **`RT-Predictor.exe`**。
 2. 程序在托盘常驻，通常 5–20 秒后自动打开 `http://127.0.0.1:8765/`。
