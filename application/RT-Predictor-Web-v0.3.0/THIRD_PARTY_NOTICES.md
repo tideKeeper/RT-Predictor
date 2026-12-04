@@ -8,6 +8,8 @@ THIRD PARTY NOTICES
 - RepoRT（HSM/Tanaka 柱参数表，data/RepoRT）
 - chemprop、RDKit、PyTorch、NumPy、pandas、SciPy、scikit-learn
 - FastAPI、Uvicorn、Pydantic、openpyxl
+- tensorboard、pulp（两步法官方推理依赖）
+- Pillow（图形渲染）
 - Vue 3、Element Plus、ECharts、Pinia、vue-router、axios
 
 对外再分发前必须逐项确认各组件与权重的许可条款。
